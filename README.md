@@ -1,6 +1,6 @@
-# Protocole Bastion
+# Bastion Protocol
 
-![Protocole Bastion](apercu.png)
+![Bastion Protocol](apercu.png)
 
 Câble ton centre de sécurité, défends la ville, puis le pays, puis le Système solaire. Un jeu incrémental gratuit, dans le navigateur, sur téléphone et ordinateur.
 
