@@ -19,5 +19,4 @@ Les deux appareils se relient directement grâce à PeerJS. Son service public r
 
 Jeu : tous droits réservés. Les bibliothèques et polices utilisées gardent leurs licences, dans `LICENCES.txt`.
 
--# Notice IA
-Jeu : Développement assisté par Intelligence Artificielle.
+*Notice IA - Jeu : Développement assisté par Intelligence Artificielle.*
